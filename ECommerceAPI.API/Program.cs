@@ -9,6 +9,7 @@ using ECommerceAPI.DAL.Entities;
 using ECommerceAPI.DAL;
 using ECommerceAPI.BLL;
 using ECommerceAPI.API.Middlewares;
+using Scalar.AspNetCore;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -102,6 +103,12 @@ if (app.Environment.IsDevelopment())
 {
     app.UseSwagger();
     app.UseSwaggerUI();
+    app.MapScalarApiReference(options =>
+    {
+        options.WithOpenApiRoutePattern("/swagger/{documentName}/swagger.json")
+               .WithTheme(ScalarTheme.DeepSpace)
+               .WithDefaultHttpClient(ScalarTarget.CSharp, ScalarClient.HttpClient);
+    });
 }
 
 app.UseMiddleware<ExceptionHandlingMiddleware>();
