@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ECommerceAPI.API/ECommerceAPI.API.csproj" />
+  <Project Path="ECommerceAPI.BLL/ECommerceAPI.BLL.csproj" />
+  <Project Path="ECommerceAPI.Common/ECommerceAPI.Common.csproj" />
+  <Project Path="ECommerceAPI.DAL/ECommerceAPI.DAL.csproj" />
+</Solution>
